@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Insights - Astrology App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="display-4">🌌 Cosmic Insights</h1>
+            <p class="lead">Discover your astrological profile across multiple systems</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-lg">
+                    <div class="card-header bg-primary text-white">
+                        <h3 class="mb-0">Enter Your Birth Details</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="birthForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="birthDate" class="form-label">Birth Date</label>
+                                    <input type="date" class="form-control" id="birthDate" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="birthTime" class="form-label">Birth Time</label>
+                                    <input type="time" class="form-control" id="birthTime" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="birthPlace" class="form-label">Birth Place (City, Country)</label>
+                                    <input type="text" class="form-control" id="birthPlace" placeholder="e.g., Seoul, South Korea" required>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="fas fa-star me-2"></i>Calculate My Chart
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div id="results" class="mt-5" style="display: none;">
+                    <div class="text-center mb-4">
+                        <h2>Your Astrological Profile</h2>
+                        <p class="text-muted">Based on your birth details</p>
+                    </div>
+
+                    <div class="row g-4">
+                        <!-- Western Astrology -->
+                        <div class="col-md-4">
+                            <div class="card h-100 border-primary">
+                                <div class="card-header bg-primary text-white">
+                                    <h4 class="mb-0">Western Astrology</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div class="text-center mb-4">
+                                        <i class="fas fa-sun fa-3x text-warning mb-3"></i>
+                                        <h3 id="sunSign">-</h3>
+                                        <p class="text-muted">Sun Sign</p>
+                                    </div>
+                                    <div class="text-center mb-4">
+                                        <i class="fas fa-moon fa-3x text-secondary mb-3"></i>
+                                        <h4 id="moonSign">-</h4>
+                                        <p class="text-muted">Moon Sign</p>
+                                    </div>
+                                    <div class="text-center">
+                                        <i class="fas fa-arrow-up fa-3x text-info mb-3"></i>
+                                        <h5 id="ascendant">-</h5>
+                                        <p class="text-muted">Ascendant</p>
+                                    </div>
+                                    <div class="mt-4 p-3 bg-light rounded">
+                                        <p id="westernInterpretation" class="mb-0"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Saju -->
+                        <div class="col-md-4">
+                            <div class="card h-100 border-success">
+                                <div class="card-header bg-success text-white">
+                                    <h4 class="mb-0">Saju (Four Pillars)</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div class="text-center mb-4">
+                                        <i class="fas fa-calendar-alt fa-3x text-success mb-3"></i>
+                                        <h4>Four Pillars</h4>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <div class="display-4" id="yearPillar">-</div>
+                                        <p class="text-muted">Year Pillar</p>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <div class="h3" id="monthPillar">-</div>
+                                        <p class="text-muted">Month Pillar</p>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <div class="h3" id="dayPillar">-</div>
+                                        <p class="text-muted">Day Pillar</p>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <div class="h3" id="hourPillar">-</div>
+                                        <p class="text-muted">Hour Pillar</p>
+                                    </div>
+                                    <div class="mt-4 p-3 bg-light rounded">
+                                        <p id="sajuInterpretation" class="mb-0"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Zi Wei Dou Shu -->
+                        <div class="col-md-4">
+                            <div class="card h-100 border-danger">
+                                <div class="card-header bg-danger text-white">
+                                    <h4 class="mb-0">Zi Wei Dou Shu</h4>
+                                </div>
+                                <div class="card-body">
+                                    <div class="text-center mb-4">
+                                        <i class="fas fa-star fa-3x text-warning mb-3"></i>
+                                        <h4>紫微斗数</h4>
+                                    </div>
+                                    <div class="text-center mb-4">
+                                        <div class="h2" id="mainPalace">-</div>
+                                        <p class="text-muted">Main Palace</p>
+                                    </div>
+                                    <div class="text-center mb-4">
+                                        <div class="h4" id="luckyStar">-</div>
+                                        <p class="text-muted">Lucky Star Position</p>
+                                    </div>
+                                    <div class="mt-4 p-3 bg-light rounded">
+                                        <p id="ziweiInterpretation" class="mb-0"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <button id="resetBtn" class="btn btn-outline-secondary">
+                            <i class="fas fa-redo me-2"></i>Start Over
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2023 Cosmic Insights - Astrology App</p>
+            <p class="text-muted small">For entertainment purposes only</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

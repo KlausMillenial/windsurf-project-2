@@ -1,0 +1,48 @@
+{
+  "western": {
+    "signs": [
+      {"name": "Aries", "symbol": "♈", "element": "Fire"},
+      {"name": "Taurus", "symbol": "♉", "element": "Earth"},
+      {"name": "Gemini", "symbol": "♊", "element": "Air"},
+      {"name": "Cancer", "symbol": "♋", "element": "Water"},
+      {"name": "Leo", "symbol": "♌", "element": "Fire"},
+      {"name": "Virgo", "symbol": "♍", "element": "Earth"},
+      {"name": "Libra", "symbol": "♎", "element": "Air"},
+      {"name": "Scorpio", "symbol": "♏", "element": "Water"},
+      {"name": "Sagittarius", "symbol": "♐", "element": "Fire"},
+      {"name": "Capricorn", "symbol": "♑", "element": "Earth"},
+      {"name": "Aquarius", "symbol": "♒", "element": "Air"},
+      {"name": "Pisces", "symbol": "♓", "element": "Water"}
+    ],
+    "interpretations": [
+      "Aries individuals are known for their courage, determination, and confidence. They are natural leaders who are passionate and motivated.",
+      "Taurus individuals are known for their reliability, patience, and love for the finer things in life. They value stability and comfort.",
+      "Gemini individuals are known for their adaptability, versatility, and curious nature. They love communication and variety in life.",
+      "Cancer individuals are known for their emotional depth, intuition, and nurturing nature. They value home and family above all.",
+      "Leo individuals are known for their creativity, passion, and generous nature. They love to be in the spotlight and inspire others.",
+      "Virgo individuals are known for their analytical minds, attention to detail, and practical approach to life. They strive for perfection.",
+      "Libra individuals are known for their diplomatic nature, sense of justice, and love for harmony. They value partnerships and balance.",
+      "Scorpio individuals are known for their passion, resourcefulness, and determination. They have a mysterious and intense personality.",
+      "Sagittarius individuals are known for their optimism, love for adventure, and philosophical nature. They seek knowledge and truth.",
+      "Capricorn individuals are known for their discipline, responsibility, and ambition. They value tradition and long-term success.",
+      "Aquarius individuals are known for their originality, independence, and humanitarian nature. They value freedom and innovation.",
+      "Pisces individuals are known for their compassion, artistic nature, and intuition. They are deeply emotional and spiritual."
+    ]
+  },
+  "saju": {
+    "interpretations": [
+      "Your Saju chart suggests a strong and independent personality with leadership qualities. You have a natural ability to take charge and inspire others.",
+      "Your Saju chart indicates a creative and expressive individual. You have a strong intuition and are often guided by your emotions and instincts.",
+      "Your Saju chart shows a practical and grounded nature. You value stability and work hard to achieve your goals with determination.",
+      "Your Saju chart reveals a communicative and adaptable personality. You thrive in social situations and enjoy intellectual stimulation.",
+      "Your Saju chart suggests a compassionate and nurturing character. You have a strong connection to family and home life."
+    ]
+  },
+  "ziwei": {
+    "interpretations": [
+      "Your Zi Wei Dou Shu chart indicates a life path of leadership and authority. You have the potential to achieve great success in your career.",
+      "Your Zi Wei Dou Shu chart suggests a life of wealth and prosperity. You have a natural talent for managing resources and creating abundance.",
+      "Your Zi Wei Dou Shu chart reveals a life of service and relationships. You find fulfillment in helping others and building strong connections."
+    ]
+  }
+}

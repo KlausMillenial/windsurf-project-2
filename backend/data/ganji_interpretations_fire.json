@@ -1,0 +1,842 @@
+{
+  "갑자": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑축": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑인": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑묘": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑진": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑사": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑오": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑미": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑신": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑유": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑술": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "갑해": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을자": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을축": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을인": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을묘": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을진": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을사": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을오": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을미": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을신": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을유": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을술": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "을해": {
+    "element": "Wood",
+    "relation": "인성",
+    "translations": {
+      "ko": "보호와 학습의 기운이 강합니다.",
+      "en": "Support and learning energies surround you.",
+      "ja": "支援と学びの運が高まります。",
+      "zh": "学习与支持运增强。",
+      "fr": "Protection, apprentissage et équilibre intérieur.",
+      "es": "Apoyo y aprendizaje rodean tu vida.",
+      "ru": "Время учёбы и внутреннего роста.",
+      "vi": "Học tập và sự hỗ trợ xung quanh bạn."
+    }
+  },
+  "병자": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병축": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병인": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병묘": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병진": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병사": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병오": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병미": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병신": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병유": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병술": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "병해": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정자": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정축": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정인": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정묘": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정진": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정사": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정오": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정미": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정신": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정유": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정술": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "정해": {
+    "element": "Fire",
+    "relation": "비겁",
+    "translations": {
+      "ko": "자기확장과 협력의 시기입니다.",
+      "en": "A time of self-expansion and collaboration.",
+      "ja": "自己拡大と協力の時期です。",
+      "zh": "自我扩展与合作的时期。",
+      "fr": "Période d’expansion personnelle et de coopération.",
+      "es": "Etapa de cooperación y crecimiento personal.",
+      "ru": "Период саморасширения и сотрудничества.",
+      "vi": "Thời kỳ mở rộng bản thân và hợp tác."
+    }
+  },
+  "무자": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무축": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무인": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무묘": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무진": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무사": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무오": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무미": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무신": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무유": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무술": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  },
+  "무해": {
+    "element": "Earth",
+    "relation": "식상",
+    "translations": {
+      "ko": "표현력과 창의성이 빛나는 시기입니다.",
+      "en": "Creativity and expression are highlighted.",
+      "ja": "創造力と表現力が高まります。",
+      "zh": "创造与表达力增强。",
+      "fr": "Créativité et expression mises en avant.",
+      "es": "Creatividad y expresión elevadas.",
+      "ru": "Рост творчества и самовыражения.",
+      "vi": "Sáng tạo và biểu đạt được tăng cường."
+    }
+  }
+}
